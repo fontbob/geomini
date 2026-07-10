@@ -1,23 +1,14 @@
 # Geomini - Compact geometric font
 
-[![][Fontspector]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
-[![][OpenType]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
-[![][Universal]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
-[![][Google Fonts]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
-[![][Glyphset]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
-
-[Fontspector]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FFontspectorQA.json
-[OpenType]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FOpentypeSpecificationChecks.json
-[Universal]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FUniversalProfileChecks.json
-[Google Fonts]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FFontFileChecks.json
-[Outline Correctness]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FOutlineCorrectnessChecks.json
-[Glyphset]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FGlyphsetChecks.json
-
-[fontbob.com/geomini](https://fontbob.com/geomini)
+Geomini is a compact geometric font inspired by Swedish traffic signs. With its super high x-height, Geomini is perfect for text, branding and interfaces. This font is published by the FontBob team: FontBob is a font editor focused on making type design more accessible.
 
 <a href="http://fontbob.com/geomini" target="_blank"><img height="45px" src="https://fontbob.com/images/download.svg" alt="Download" /></a>
 
 <a href="https://fontbob.com/app/?remixFontId=49721a3c-9bff-48fa-82c1-d89c2054fadf" target="_blank"><img height="45px" src="https://fontbob.com/images/remix.svg" alt="Remix" /></a>
+
+[Web specimen](https://fontbob.com/geomini)
+
+[Use Geomini via Google Fonts](https://fonts.google.com/specimen/Geomini)
 
 ![Sample Image](documentation/figma/Image-1.png)
 ![Sample Image](documentation/figma/Image-2.png)
@@ -26,13 +17,7 @@
 
 ## About
 
-Geomini is a compact geometric font inspired by Swedish traffic signs.
-
-With its super high x-height, Geomini is perfect for text, branding and interfaces.
-
-This font is published by the FontBob team.
-
-FontBob is a font editor focused on making type design more accessible.
+[Learn more about FontBob](https://fontbob.com/home)
 
 ## Building
 
@@ -54,6 +39,20 @@ python3 -m venv venv
 ```
 
 The proof files and QA tests are also available automatically via GitHub Actions - look at https://fontbob.github.io/geomini.
+
+[![][Fontspector]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
+[![][OpenType]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
+[![][Universal]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
+[![][Google Fonts]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
+[![][Glyphset]](https://fontbob.github.io/geomini/fontspector/fontspector-report.html)
+
+[Fontspector]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FFontspectorQA.json
+[OpenType]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FOpentypeSpecificationChecks.json
+[Universal]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FUniversalProfileChecks.json
+[Google Fonts]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FFontFileChecks.json
+[Outline Correctness]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FOutlineCorrectnessChecks.json
+[Glyphset]: https://img.shields.io/endpoint?url=https%3A%2F%2Ffontbob.github.io%2Fgeomini%2Fbadges%2FGlyphsetChecks.json
+
 
 ## Changelog
 
