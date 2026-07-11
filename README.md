@@ -18,9 +18,11 @@ Geomini is a compact geometric font inspired by Swedish traffic signs. With its 
 
 ## About
 
+Designed by the FontBob team.
+
 [Learn more about FontBob](https://fontbob.com/home)
 
-[Contact information](https://fontbob.com/about-us)
+[Contact](https://fontbob.com/about-us)
 
 ## Building
 
